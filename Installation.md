@@ -1,0 +1,15 @@
+# Android 
+`komeet.apk`
+
+# iOS
+`komeet.ipa`
+
+## Note pour iOS
+* Installer avec `cydia Impactor` http://www.cydiaimpactor.com/
+* Ne pas utiliser son vrai identifiant Apple
+
+***Dans l'attente d'avoir un compte développeur officiel Apple via l'université***
+
+###  ***Do not "Run as Administrator" Impactor; doing this makes drag/drop of files not work on Windows 10.*** 
+
+### For iOS, if you are using `Windows`, you definitely need to have `iTunes` installed for this tool to work (for different reasons). 
