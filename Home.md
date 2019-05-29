@@ -1,25 +1,7 @@
-# Welcome to our project
-to run, you will need to get dependencies 👍
+# Projet Komeet (commit, Komet, co-meet...)
 
-# Requirements:
-* Android Studio with dart, flutter, firebase plugins installed
-* Android SDK >= 28
-* Flutter
-* Dart SDK (included in Flutter)
-* An Android x86 VM having an up-to-date version of Google-Services
+## But du projet
 
-## Mac OS users
+### Contributeurs et remerciements
 
-* cocoapods is a dependency, you can install it with HomeBrew
-* `brew install cocoapods`
-
-# To start with:
-`git clone https://github.com/stanfrbd/flutter_app_komeet.git` 
-
-`cd flutter_app_komeet`
-
-`flutter packages get` 
-
-`flutter run`
-
-
+### Références
