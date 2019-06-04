@@ -1,12 +1,15 @@
 # Android 
 `komeet.apk`
 
+* Il est nécessaire d'autoriser les `sources inconnues`, l'application ne devrait pas demander d'autorisation particulière
+
 # iOS
 `komeet.ipa`
 
 ## Note pour iOS
-* Installer avec `cydia Impactor` http://www.cydiaimpactor.com/
+* Installer avec [`cydia Impactor`](http://www.cydiaimpactor.com/) ceci est légal.
 * Ne pas utiliser son vrai identifiant Apple
+* Peut ne pas fonctionner...
 
 ***Dans l'attente d'avoir un compte développeur officiel Apple via l'université***
 
