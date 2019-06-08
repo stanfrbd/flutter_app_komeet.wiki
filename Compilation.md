@@ -1,5 +1,8 @@
 # Pré-requis
 * On part du principe que `flutter doctor` ***ne vous renvoie aucune erreur*** (sauf celle du no plugged device si l'émulateur est éteint).
+ 
+![Capture d’écran 2019-06-08 à 16 51 41](https://user-images.githubusercontent.com/44167150/59148837-e30d0500-8a0d-11e9-9f1d-63894e55ff57.png)
+
 # On commence avec
 * `git clone https://github.com/stanfrbd/flutter_app_komeet.git`  
 
