@@ -12,6 +12,10 @@ Fichier qui permet d'exclure des fichiers à enregistrer dans le dépôt git : l
 Vitrine de notre projet, recommandé pour tout projet sur GitHub ou pour une bonne communication.
 
 # Android
+* `pubspec.yaml`
+
+Fichier de dépendances `flutter`, donne des informations précises sur les paquets à utiliser lors de la compilation, utile pour les import dans les fichiers `*.dart`.
+
 * `.metadata`
 
 Contient des information sur la version de `flutter` (qui change très souvent), il est intéressant de connaître la bonne version au moment de la compilation. Certaines instructions peuvent ainsi être marquées comme `deprecated` (obsolètes).
