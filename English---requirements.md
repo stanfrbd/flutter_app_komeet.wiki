@@ -3,7 +3,7 @@ to run, you will need to get dependencies 👍
 
 # Requirements:
 * Android Studio with dart, flutter, firebase plugins installed
-* Android SDK >= 28
+* Android SDK == 28
 * Flutter
 * Dart SDK (included in Flutter)
 * An Android x86 VM having an up-to-date version of Google-Services
