@@ -12,6 +12,8 @@ On récupère ensuite toutes les dépendances (dependencies du `pubspecs.yaml`)
 On peut utiliser `Android Studio` (1 à 3 Go de RAM) sans compter `JDK binary` qui tourne en arrière-plan (environ 1 Go de RAM)
 Utilisation intensive du processeur (+ de 50%)
 
+***Attention*** les `plateform-tools` de `Android SDK` doivent être à la version 28 et non 29, erreur de compilation dûe à `flutter` et au `SDK Android` (pas notre code :))
+
 * On peut aussi choisir de lancer l'émulateur ou de brancher son smartphone afin de lancer la compilation
 * `flutter run` 
 
